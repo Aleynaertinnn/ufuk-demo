@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/ufuk-demo/_next/static/chunks/3jj46nk03_wz_.js"
+4:"/ufuk-demo/_next/static/chunks/17jxty_7he902.js"
+5:"/ufuk-demo/_next/static/chunks/050jbf-qruzgx.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/ufuk-demo/_next/static/chunks/26i-2ef3l64rf.js"
+d:I[5500,["$3","$4","$5","$c"],"Image"]
+e:I[22016,["$3","$4","$5","$c"],""]
+f:I[48847,["$3","$4","$5","$c"],"default"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+18:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-3 sm:mx-5 mt-3 mb-12 text-ink md:mt-4 ","children":[["$","header",null,{"className":"relative isolate overflow-hidden border border-solid border-ink bg-ink text-paper mb-8 md:mb-12","children":[["$","div",null,{"aria-hidden":"true","className":"pointer-events-none absolute inset-0 -z-10 overflow-hidden","children":["$","$Ld",null,{"src":"/ufuk-demo/images/ufuk-banner-linework.png.png","alt":"","fill":true,"sizes":"100vw","className":"object-cover object-right-top opacity-15 mix-blend-screen sm:object-contain sm:opacity-20"}]}],["$","nav",null,{"aria-label":"Sayfa yolu","className":"relative border-0 border-b border-solid border-paper/20 px-5 py-4 sm:px-8 lg:px-12","children":["$","ol",null,{"className":"m-0 flex list-none flex-wrap items-center gap-x-3 gap-y-2 p-0 text-xs leading-relaxed sm:text-sm","children":[[["$","li","/-0",{"className":"flex min-w-0 items-center gap-3","children":[["$","$Le",null,{"href":"/","className":"text-paper/70 no-underline transition-colors hover:text-paper focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper","children":"Anasayfa"}],["$","span",null,{"aria-hidden":"true","className":"text-paper/40","children":"/"}]]}]],["$","li",null,{"aria-current":"page","className":"min-w-0 font-medium break-words","children":"Projeler"}]]}]}],["$","div",null,{"className":"relative px-5 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20","children":[["$","span",null,{"aria-hidden":"true","className":"absolute top-5 right-5 h-4 w-4 border-0 border-t border-r border-solid border-paper/45 sm:right-8 lg:right-12"}],["$","p",null,{"className":"mt-0 mb-5 font-handwritten text-xs leading-relaxed tracking-[.08em] text-paper/70 sm:text-sm","children":"SEÇİLİ PROJELER"}],["$","div",null,{"className":"grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-end lg:gap-16","children":[["$","h1",null,{"className":"m-0 max-w-[22ch] font-display text-[clamp(32px,4.5vw,68px)] leading-[1.1] font-medium tracking-[-.055em] text-balance break-words","children":"Yaşama alan açan mekânlar."}],["$","p",null,{"className":"m-0 max-w-[48ch] text-sm leading-[1.9] text-pretty text-paper/70 sm:text-base","children":"Her projemizde yerin ruhunu, ışığı ve yaşamın ihtiyaçlarını bir araya getiriyoruz. Çizgiden mekâna uzanan çalışmalarımızı keşfedin."}]]}],["$","span",null,{"aria-hidden":"true","className":"absolute bottom-5 left-5 h-4 w-4 border-0 border-b border-l border-solid border-paper/45 sm:left-8 lg:left-12"}]]}]]}],["$","$Lf",null,{}]]}],[["$","script","script-0",{"src":"/ufuk-demo/_next/static/chunks/26i-2ef3l64rf.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+1:[["children",{"s":"projeler","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Projeler | Ufuk Mimarlık"}],["$","meta","1",{"name":"description","content":"Ufuk Mimarlık projeleri: fikirden çizime, çizimden yaşama."}],["$","link","2",{"rel":"icon","href":"/ufuk-demo/images/brand/ulus-logo.svg"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$a"}},"a":"$@1a","u":"$@1b","b":"qqlk1h-zdU2cbxBXdXPnW"}
+12:null
+1b:true
+a:300
+a:C
+1a:0
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"

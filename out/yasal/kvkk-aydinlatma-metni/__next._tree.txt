@@ -1,0 +1,9 @@
+:HL["/ufuk-demo/_next/static/chunks/0pfutpybqb9q1.css","style"]
+:HL["/ufuk-demo/_next/static/media/ArchitectsDaughter_Regular-s.p.35e9ng1lgn_x6.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/ufuk-demo/_next/static/media/DMSans_Variable-s.p.3-kxqdo2beoh6.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/ufuk-demo/_next/static/media/Montserrat_Variable-s.p.3jtw53q37e1ol.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/ufuk-demo/_next/static/media/SpaceGrotesk_Variable-s.p.3bk34495xijiu.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"kvkk-aydinlatma-metni","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"yasal","h":64,"c":"$Q2"}]]
+0:{"b":"qqlk1h-zdU2cbxBXdXPnW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
